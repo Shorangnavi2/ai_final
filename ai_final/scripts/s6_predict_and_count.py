@@ -9,14 +9,14 @@ import matplotlib.pyplot as plt
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 
-from models.action_models import ConfigurableCNN1D
+from models.action_models import PostExamCNN1D
 from utils.rep_counter import fit_rep_profiles, count_action_reps
 
 TEST_DIR = ROOT / "data" / "test_processed"
 PROCESSED_DIR = ROOT / "data" / "processed"
 LABEL_PATH = ROOT / "data" / "dataset" / "labels.json"
-MODEL_PATH = ROOT / "checkpoints" / "final_cnn1d.pth"
-HIST_PATH = ROOT / "results" / "final_cnn_history.json"
+MODEL_PATH = ROOT / "checkpoints" / "final_cnn1d_postexam.pth"
+CFG_PATH = ROOT / "results" / "postexam_cnn_config.json"
 PROFILE_PATH = ROOT / "checkpoints" / "rep_profiles.json"
 
 RESULT_DIR = ROOT / "results"
@@ -46,7 +46,8 @@ def save_individual_waveform(sig, active_mask, rep_frames, prom, pred_label, con
     ax.legend(fontsize=8)
     ax.grid(alpha=0.3)
     plt.tight_layout()
-    plt.savefig(REP_GRAPH_DIR / f"06_rep_{file_stem}.png", dpi=150)
+    out_path = REP_GRAPH_DIR / f"06_rep_{file_stem}.png"
+    plt.savefig(str(out_path), dpi=150)
     plt.close(fig)
 
 
@@ -55,8 +56,8 @@ def main():
 
     with open(LABEL_PATH, "r", encoding="utf-8") as f:
         labels = json.load(f)
-    with open(HIST_PATH, "r", encoding="utf-8") as f:
-        train_meta = json.load(f)
+    with open(CFG_PATH, "r", encoding="utf-8") as f:
+        acfg = json.load(f)
 
     # 1) rep_profiles.json 로드 (없으면 학습 데이터로 자동 생성)
     if PROFILE_PATH.exists():
@@ -66,21 +67,22 @@ def main():
         profiles = fit_rep_profiles(PROCESSED_DIR, PROFILE_PATH)
 
     known_names = [k for k, _ in sorted(labels.items(), key=lambda kv: kv[1])]
-    cfg = train_meta["config"]
 
-    model = ConfigurableCNN1D(
+    # 2) 최신 개선 모델(PostExamCNN1D) 로드
+    model = PostExamCNN1D(
         in_features=99,
         num_classes=len(known_names),
-        channels=cfg["channels"],
-        kernels=cfg["kernels"],
-        dropout=cfg["dropout"],
-        pool=cfg["pool"],
-        use_velocity=cfg.get("use_velocity", True),
+        channels=tuple(acfg["channels"]),
+        kernels=tuple(acfg["kernels"]),
+        dropout=acfg["dropout"],
+        arm_lat_weight=acfg["arm_lat_weight"],
+        use_arm_lateral=acfg["use_arm_lateral"],
+        use_class_intrinsic=acfg["use_class_intrinsic"],
     ).to(device)
     model.load_state_dict(torch.load(MODEL_PATH, map_location=device, weights_only=True))
     model.eval()
 
-    # 2) 5종 테스트 파일 수집 (unknown 폴더 제외)
+    # 3) 5종 테스트 파일 수집 (unknown 폴더 제외)
     test_files = []
     for cdir in sorted(d for d in TEST_DIR.iterdir() if d.is_dir()):
         cname = cdir.name.lower()
@@ -94,7 +96,7 @@ def main():
     success_records = []
     skipped_records = []
 
-    print(f"\n=== Step 6: Correctly Classified Test Files Rep Counting (Total Known Files: {len(test_files)}) ===")
+    print(f"\n=== Step 6 [PostExamCNN1D]: Correctly Classified Test Files Rep Counting (Total Known Files: {len(test_files)}) ===")
 
     for true_label, npy_path in test_files:
         motion = np.load(npy_path)
@@ -157,14 +159,14 @@ def main():
         print("\n예측에 성공한 테스트 파일이 없습니다.")
         return
 
-    # 3) 결과 CSV 저장
+    # 4) 결과 CSV 저장
     df = pd.DataFrame(success_records)
     csv_path = RESULT_DIR / "06_test_rep_counts.csv"
     df.to_csv(csv_path, index=False, encoding="utf-8-sig")
     print(f"\nSaved Rep Count Table -> {csv_path.relative_to(ROOT)}")
     print(f"Saved Individual Waveforms -> {REP_GRAPH_DIR.relative_to(ROOT)}/ ({len(df)} files)")
 
-    # 4) 전체 성공 파일 횟수 요약 막대그래프 출력
+    # 5) 전체 성공 파일 횟수 요약 막대그래프 출력
     plt.rcParams["font.family"] = "Malgun Gothic"
     plt.rcParams["axes.unicode_minus"] = False
 
@@ -175,16 +177,17 @@ def main():
         ax.text(bar.get_x() + bar.get_width() / 2, bar.get_height() + 0.1, f"{r}회", ha="center", va="bottom", fontsize=9)
 
     ax.set_ylabel("Counted Reps")
-    ax.set_title(f"Step 6: Rep Counting on Correctly Classified Test Files ({len(df)} files)", fontweight="bold")
+    ax.set_title(f"Step 6 [PostExamCNN1D]: Rep Counting on Correctly Classified Test Files ({len(df)} files)", fontweight="bold")
     ax.set_ylim(0, max(df["counted_reps"].max() + 1.5, 3))
     plt.xticks(rotation=30, ha="right", fontsize=8.5)
     plt.grid(axis="y", alpha=0.3)
     plt.tight_layout()
 
-    summary_img = GRAPH_DIR / "06_test_rep_summary.png"
-    plt.savefig(summary_img, dpi=180)
+    summary_img = GRAPH_DIR / "06_test_rep_summary_postexam.png"
+    plt.savefig(str(summary_img), dpi=180, bbox_inches="tight")
     print(f"Saved Summary Chart -> {summary_img.relative_to(ROOT)}")
     plt.show()
+    plt.close(fig)
 
 
 if __name__ == "__main__":
