@@ -1,0 +1,7 @@
+﻿setting,best_val_acc,best_val_f1,min_val_loss,train_acc_at_best,overfit_gap,best_epoch
+M3_BatchNorm,0.9,0.8473,0.3073,0.9577,0.0577,26
+M5_Wider_MLP,0.9182,0.8436,0.5989,0.9366,0.0184,10
+M4_AdamW_Cosine,0.9091,0.8359,0.6056,0.9577,0.0487,11
+M0_Baseline,0.9,0.827,0.3901,0.993,0.093,23
+M1_Tanh_Act,0.9,0.8214,0.3803,0.9225,0.0225,4
+M2_Dropout_WD,0.8909,0.7958,0.3932,0.8169,-0.074,4

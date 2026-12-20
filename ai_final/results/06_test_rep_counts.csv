@@ -1,0 +1,15 @@
+﻿file,class,confidence,frames,counted_reps,rep_frames
+lunge 4.npy,lunge,0.782,296,7,"[10, 43, 71, 95, 156, 184, 256]"
+lunge 5.npy,lunge,0.8956,279,5,"[45, 74, 101, 121, 169]"
+lunge1.npy,lunge,0.8892,190,1,[141]
+lunge3.npy,lunge,0.8412,279,3,"[17, 139, 245]"
+pushup 1.npy,pushup,0.7304,126,1,[78]
+pushup 2.npy,pushup,0.7905,122,0,[]
+pushup 4.npy,pushup,0.7172,167,1,[88]
+pushup 5.npy,pushup,0.6742,298,1,[91]
+situp 1.npy,situp,0.7529,169,2,"[61, 121]"
+situp 2.npy,situp,0.8508,167,2,"[76, 140]"
+situp 3.npy,situp,0.6925,181,0,[]
+situp 4.npy,situp,0.745,208,3,"[50, 103, 153]"
+situp 5.npy,situp,0.9292,231,3,"[87, 143, 193]"
+squat 1.npy,squat,0.9559,142,3,"[31, 78, 126]"

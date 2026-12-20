@@ -1,0 +1,26 @@
+﻿video,true_label,pred_label,top_candidate,confidence,entropy,frames,correct
+lunge 4.mp4,lunge,lunge,lunge,0.782,0.438,296,True
+lunge 5.mp4,lunge,lunge,lunge,0.8956,0.2891,279,True
+lunge1.mp4,lunge,lunge,lunge,0.8892,0.3074,190,True
+lunge2.mp4,lunge,squat,squat,0.4873,0.5918,311,False
+lunge3.mp4,lunge,lunge,lunge,0.8412,0.3619,279,True
+pushup 1.mp4,pushup,pushup,pushup,0.7304,0.5839,126,True
+pushup 2.mp4,pushup,pushup,pushup,0.7905,0.4892,122,True
+pushup 3.mp4,pushup,situp,situp,0.5068,0.8283,111,False
+pushup 4.mp4,pushup,pushup,pushup,0.7172,0.5985,167,True
+pushup 5.mp4,pushup,pushup,pushup,0.6742,0.6182,298,True
+russiantwist 1.mp4,russiantwist,situp,situp,0.8588,0.3627,473,False
+russiantwist 2.mp4,russiantwist,russiantwist,russiantwist,0.7127,0.5996,462,True
+russiantwist 3.mp4,russiantwist,russiantwist,russiantwist,0.5728,0.6099,387,True
+russiantwist 4.mp4,russiantwist,russiantwist,russiantwist,0.8353,0.4034,270,True
+russiantwist 5.mp4,russiantwist,situp,situp,0.6958,0.5692,297,False
+situp 1.mp4,situp,situp,situp,0.7529,0.5491,169,True
+situp 2.mp4,situp,situp,situp,0.8508,0.3662,167,True
+situp 3.mp4,situp,situp,situp,0.6925,0.5852,181,True
+situp 4.mp4,situp,situp,situp,0.745,0.5571,208,True
+situp 5.mp4,situp,situp,situp,0.9292,0.2179,231,True
+squat 1.mp4,squat,lunge,lunge,0.6281,0.6143,258,False
+squat 2.mp4,squat,squat,squat,0.7924,0.3927,265,True
+squat 3.mp4,squat,squat,squat,0.8366,0.3436,235,True
+squat 4.mp4,squat,squat,squat,0.828,0.3532,258,True
+squat 5.mp4,squat,squat,squat,0.6499,0.6415,215,True

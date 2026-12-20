@@ -1,0 +1,31 @@
+{
+  "winner_on_val": "cnn1d_tuned",
+  "best_mlp_setting": "M3_BatchNorm",
+  "best_cnn_setting": "C5_Vel_Feature",
+  "mlp_val": {
+    "val_acc": 0.9,
+    "macro_f1": 0.8397,
+    "val_loss": 0.376,
+    "avg_conf": 0.8841,
+    "per_class_f1": [
+      0.963,
+      1.0,
+      0.8364,
+      0.5714,
+      0.8276
+    ]
+  },
+  "cnn_val": {
+    "val_acc": 0.9,
+    "macro_f1": 0.8398,
+    "val_loss": 0.3697,
+    "avg_conf": 0.8197,
+    "per_class_f1": [
+      0.9167,
+      1.0,
+      0.8679,
+      0.5,
+      0.9143
+    ]
+  }
+}

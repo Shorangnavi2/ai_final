@@ -1,0 +1,45 @@
+{
+  "selected_setting": "C5_Vel_Feature",
+  "in_features": 99,
+  "num_classes": 5,
+  "config": {
+    "channels": [
+      64,
+      32
+    ],
+    "kernels": [
+      7,
+      5
+    ],
+    "dropout": 0.45,
+    "pool": "avg",
+    "lr": 0.0005,
+    "weight_decay": 0.005,
+    "use_aug": true,
+    "use_class_weight": true,
+    "use_velocity": true
+  },
+  "metrics": {
+    "setting": "C5_Vel_Feature",
+    "best_val_acc": 0.9,
+    "best_val_f1": 0.8398,
+    "min_val_loss": 0.3943,
+    "train_acc_at_best": 0.9624,
+    "overfit_gap": 0.0624,
+    "best_epoch": 9,
+    "per_class_f1": [
+      0.9167,
+      1.0,
+      0.8679,
+      0.5,
+      0.9143
+    ]
+  },
+  "class_names": [
+    "lunge",
+    "pushup",
+    "russiantwist",
+    "situp",
+    "squat"
+  ]
+}

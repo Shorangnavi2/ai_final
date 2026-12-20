@@ -1,0 +1,6 @@
+﻿Class,MLP (M3_BatchNorm) F1,1D-CNN F1,Diff (CNN - MLP)
+lunge,0.9167,0.8936,-0.0231
+pushup,1.0,1.0,0.0
+russiantwist,0.8846,0.8679,-0.0167
+situp,0.5263,0.5,-0.0263
+squat,0.9091,0.8889,-0.0202

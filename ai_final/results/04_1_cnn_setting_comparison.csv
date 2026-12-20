@@ -1,0 +1,7 @@
+﻿setting,best_val_acc,best_val_f1,min_val_loss,train_acc_at_best,overfit_gap,best_epoch
+C1_Light_CNN,0.8909,0.8397,0.3264,0.9648,0.0739,13
+C4_ClassWeight,0.9,0.8393,0.3966,0.838,-0.062,2
+C3_AdamW_Cosine,0.8909,0.8301,0.3102,0.9695,0.0786,13
+C0_Default,0.8909,0.8301,0.3981,0.9577,0.0668,12
+C2_WideKernel,0.8909,0.8291,0.3092,0.9789,0.088,9
+C5_MaxAvgPool,0.8909,0.8258,0.3919,0.993,0.102,15

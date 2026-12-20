@@ -1,0 +1,19 @@
+{
+  "selected_setting": "C5_Heavy_sT_0.3",
+  "reference_video": "data\\raw_videos\\lunge\\v_Lunges_g01_c01.avi",
+  "mediapipe_params": {
+    "model_complexity": 2,
+    "smooth_landmarks": true,
+    "min_detection_confidence": 0.3,
+    "min_tracking_confidence": 0.3
+  },
+  "metrics": {
+    "detection_rate": 90.83969465648855,
+    "mean_vis": 0.6507995611790455,
+    "low_vis_pct": 37.967914438502675,
+    "mean_jerk": 0.11572083650930355,
+    "bone_std": 0.0473260178839357,
+    "fps": 14.312274011117381,
+    "suitability_score": 86.46
+  }
+}

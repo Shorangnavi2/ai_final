@@ -1,0 +1,92 @@
+{
+  "lunge": {
+    "train_videos": {
+      "v_Lunges_g01_c04.npy": 16,
+      "v_Lunges_g01_c06.npy": 13,
+      "v_Lunges_g05_c02.npy": 15,
+      "v_Lunges_g05_c03.npy": 13,
+      "v_Lunges_g06_c01.npy": 15,
+      "v_Lunges_g06_c04.npy": 16,
+      "v_Lunges_g06_c07.npy": 16
+    },
+    "val_videos": {
+      "v_Lunges_g01_c01.npy": 12,
+      "v_Lunges_g05_c01.npy": 14
+    },
+    "train_seqs": 104,
+    "val_seqs": 26,
+    "val_seq_ratio_pct": 20.0
+  },
+  "pushup": {
+    "train_videos": {
+      "push-up_17.npy": 5,
+      "push-up_22.npy": 9,
+      "push-up_27.npy": 9,
+      "push-up_41.npy": 6,
+      "push-up_44.npy": 6,
+      "push-up_54.npy": 50,
+      "push-up_56.npy": 37
+    },
+    "val_videos": {
+      "push-up_43.npy": 4,
+      "push-up_55.npy": 30
+    },
+    "train_seqs": 122,
+    "val_seqs": 34,
+    "val_seq_ratio_pct": 21.8
+  },
+  "russiantwist": {
+    "train_videos": {
+      "russian twist_10.npy": 8,
+      "russian twist_12.npy": 8,
+      "russian twist_13.npy": 14,
+      "russian twist_3.npy": 13,
+      "russian twist_7.npy": 15,
+      "russian twist_8.npy": 19,
+      "russian twist_9.npy": 14
+    },
+    "val_videos": {
+      "russian twist_11.npy": 11,
+      "russian twist_2.npy": 12
+    },
+    "train_seqs": 91,
+    "val_seqs": 23,
+    "val_seq_ratio_pct": 20.2
+  },
+  "situp": {
+    "train_videos": {
+      "030.npy": 7,
+      "036.npy": 10,
+      "044.npy": 4,
+      "066.npy": 7,
+      "079.npy": 5,
+      "085.npy": 4,
+      "087.npy": 4
+    },
+    "val_videos": {
+      "006.npy": 6,
+      "027.npy": 4
+    },
+    "train_seqs": 41,
+    "val_seqs": 10,
+    "val_seq_ratio_pct": 19.6
+  },
+  "squat": {
+    "train_videos": {
+      "sekunder_sekunder_squat_kaggle18_rep18.npy": 2,
+      "sekunder_sekunder_squat_kaggle25_rep25.npy": 8,
+      "sekunder_sekunder_squat_kaggle39_rep39.npy": 7,
+      "sekunder_sekunder_squat_kaggle48_rep48.npy": 19,
+      "sekunder_sekunder_squat_kaggle49_rep49.npy": 7,
+      "sekunder_sekunder_squat_kaggle54_rep54.npy": 19,
+      "squat_17.npy": 6
+    },
+    "val_videos": {
+      "squat_18.npy": 5,
+      "squat_24.npy": 12
+    },
+    "train_seqs": 68,
+    "val_seqs": 17,
+    "val_seq_ratio_pct": 20.0
+  }
+}

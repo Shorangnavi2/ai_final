@@ -1,0 +1,21 @@
+{
+  "selected_method": "P5_Adv_SG15",
+  "reference_npz": "data\\raw_keypoints\\lunge\\v_Lunges_g01_c01.npz",
+  "params": {
+    "mode": "enhanced",
+    "vis_thresh": 0.5,
+    "win_len": 15,
+    "poly": 3,
+    "bone_norm": true,
+    "ground": "smooth",
+    "ground_win": 25
+  },
+  "metrics": {
+    "mean_jerk": 0.008939509291444561,
+    "p99_jerk": 0.06010707039433205,
+    "bone_std": 1.4423275285801714e-09,
+    "ground_mae": 0.0019952393112672427,
+    "fidelity_r": 0.9514680678652876,
+    "suitability_score": 93.47
+  }
+}

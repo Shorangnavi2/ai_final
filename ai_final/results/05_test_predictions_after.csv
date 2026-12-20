@@ -1,0 +1,46 @@
+﻿file,true_label,pred_label,top_known_class,max_conf,min_knee_deg,pelvis_drop_m,spread_score,gate_note
+lunge 1.npy,lunge,lunge,lunge,0.68,84.6,0.196,3.586,pass
+lunge 2.npy,lunge,squat,squat,0.759,104.5,0.237,3.415,pass
+lunge 3.npy,lunge,lunge,squat,0.8566,101.1,0.153,4.025,squat->lunge
+lunge 4.npy,lunge,lunge,squat,0.523,81.6,0.257,4.306,squat->lunge
+lunge 5.npy,lunge,lunge,squat,0.9016,89.0,0.215,4.034,squat->lunge
+pushup 1.npy,pushup,pushup,pushup,0.7766,137.3,0.228,1.306,pass
+pushup 2.npy,pushup,pushup,pushup,0.7787,133.2,0.145,1.774,pass
+pushup 3.npy,pushup,unknown,russiantwist,0.3849,31.6,0.321,3.098,low_conf
+pushup 4.npy,pushup,pushup,pushup,0.7981,56.1,0.214,1.323,pass
+pushup 5.npy,pushup,pushup,pushup,0.7339,41.0,0.335,1.385,pass
+russiantwist 1.npy,russiantwist,situp,situp,0.7268,94.6,0.063,2.283,pass
+russiantwist 2.npy,russiantwist,russiantwist,russiantwist,0.6905,94.8,0.197,1.5,pass
+russiantwist 3.npy,russiantwist,russiantwist,russiantwist,0.5996,110.2,0.089,1.99,pass
+russiantwist 4.npy,russiantwist,russiantwist,russiantwist,0.7648,99.5,0.113,0.979,pass
+russiantwist 5.npy,russiantwist,unknown,situp,0.4191,97.0,0.057,2.274,low_conf
+situp 1.npy,situp,situp,situp,0.5901,63.4,0.137,1.892,pass
+situp 2.npy,situp,situp,situp,0.6611,61.1,0.139,1.345,pass
+situp 3.npy,situp,situp,situp,0.5669,46.6,0.282,1.807,pass
+situp 4.npy,situp,situp,situp,0.6161,68.2,0.104,1.633,pass
+situp 5.npy,situp,situp,situp,0.7901,52.0,0.12,1.351,pass
+squat 1.npy,squat,squat,squat,0.7025,63.4,0.264,2.14,pass
+squat 2.npy,squat,squat,squat,0.9076,75.4,0.222,2.007,pass
+squat 3.npy,squat,squat,squat,0.8946,61.8,0.287,2.462,pass
+squat 4.npy,squat,squat,squat,0.8925,62.7,0.272,2.44,pass
+squat 5.npy,squat,squat,squat,0.5851,69.8,0.235,1.1,pass
+Arm Raises 1.npy,unknown,unknown,squat,0.8489,138.1,0.024,1.73,ood_reject
+Arm Raises 2.npy,unknown,unknown,squat,0.4911,143.9,0.035,1.267,ood_reject
+Arm Raises 3.npy,unknown,unknown,squat,0.3866,133.7,0.058,1.425,low_conf
+Arm Raises 4.npy,unknown,unknown,lunge,0.7567,156.4,0.063,1.139,ood_reject
+Arm Raises 5.npy,unknown,unknown,lunge,0.7783,155.0,0.067,0.865,ood_reject
+Mountain 1.npy,unknown,unknown,situp,0.381,52.3,0.195,2.772,low_conf
+Mountain 2.npy,unknown,russiantwist,russiantwist,0.581,58.5,0.25,1.238,pass
+Mountain 3.npy,unknown,russiantwist,russiantwist,0.4854,61.4,0.014,1.758,pass
+Mountain 4.npy,unknown,pushup,pushup,0.7984,79.3,0.291,1.416,pass
+Mountain 5.npy,unknown,pushup,pushup,0.7756,76.1,0.11,1.948,pass
+Side Bends 1.npy,unknown,unknown,squat,0.6452,107.9,0.089,2.15,ood_reject
+Side Bends 2.npy,unknown,unknown,lunge,0.8225,145.1,0.106,1.462,ood_reject
+Side Bends 3.npy,unknown,unknown,squat,0.4626,147.8,0.108,1.906,ood_reject
+Side Bends 4.npy,unknown,unknown,lunge,0.4441,140.3,0.112,1.164,low_conf
+Side Bends 5.npy,unknown,unknown,lunge,0.7576,147.5,0.189,0.735,ood_reject
+Step Jacks 1.npy,unknown,unknown,squat,0.9244,134.6,0.039,1.809,ood_reject
+Step Jacks 2.npy,unknown,unknown,squat,0.7675,144.9,0.052,1.643,ood_reject
+Step Jacks 3.npy,unknown,unknown,squat,0.8206,115.2,0.175,1.531,ood_reject
+Step Jacks 4.npy,unknown,unknown,squat,0.6639,147.7,0.106,0.887,ood_reject
+Step Jacks 5.npy,unknown,unknown,squat,0.801,149.6,0.107,1.397,ood_reject

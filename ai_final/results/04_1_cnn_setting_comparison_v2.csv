@@ -1,0 +1,7 @@
+﻿setting,best_val_acc,best_val_f1,min_val_loss,train_acc_at_best,overfit_gap,best_epoch
+C5_Vel_Feature,0.9,0.8398,0.3943,0.9624,0.0624,9
+C1_LowerLR,0.9091,0.8389,0.3544,0.9484,0.0393,8
+C4_Aug_Weight,0.8818,0.8213,0.4067,0.9624,0.0806,9
+C3_Aug_Noise,0.8909,0.8188,0.3611,0.9765,0.0856,9
+C0_Ref_C3,0.9,0.8118,0.3204,0.9601,0.0601,8
+C2_Wide_LowLR,0.8727,0.7826,0.4604,0.9085,0.0357,4

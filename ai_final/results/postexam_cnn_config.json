@@ -1,0 +1,21 @@
+{
+  "model_class": "PostExamCNN1D",
+  "channels": [
+    64,
+    32
+  ],
+  "kernels": [
+    7,
+    5
+  ],
+  "dropout": 0.4,
+  "arm_lat_weight": 1.3,
+  "use_arm_lateral": true,
+  "use_class_intrinsic": false,
+  "best_epoch": 6,
+  "val_acc": 0.8909,
+  "val_macro_f1": 0.8293,
+  "val_loss": 0.5404,
+  "shuffled_val_acc": 0.8909,
+  "shuffled_val_f1": 0.8293
+}
