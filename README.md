@@ -37,8 +37,7 @@ pip install -r requirements.txt
    ```
 
 3. **모델 학습 (평가 전 기준선 Before & 평가 후 개선 모델 After)**
-   ```bash
-   python scripts/s4_1_cnn_condition_comparison.py    
+   ```bash   
    python scripts/s4_train_final_cnn.py      # Before: C5_Vel_Feature (1D-CNN)
    python scripts/s4_postexam_improve.py     # After: PostExamCNN1D (팔 수평 속도 + 3D 하체 특징)
    ```
