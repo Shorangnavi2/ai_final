@@ -1,0 +1,15 @@
+# Python Python 3.10.22
+mediapipe==0.10.14
+opencv-python==5.1.0.95
+pandas==2.3.3
+pip==26.2.2
+pytubefix==11.4.0
+scikit-learn==1.7.2
+solutions==0.0.2
+torchvision==0.29.2
+viser==1.1.1
+wheel==0.48.0
+torch==2.14.1
+numpy==2.2.6
+matplotlib==3.10.9
+scipy==1.15.3
